@@ -70,6 +70,7 @@ Grayscale Image Colorization with Generative Adversarial Networks. https://arxiv
 ### Web
 
 * [ArtImageHub](https://www.artimagehub.com/) - AI photo restorer, colorizer, and enhancer. Restore damaged or faded old photos, add color, and enhance faces. $4.99 one-time, no subscription.
+* [Colorize Photos](https://colorize.photos/) - AI colorizer for black-and-white photos. Free preview with a watermark, 3 a day, no sign-up. Clean file $1.69, or $4.99 for 40.
 
 ## :books: Relevant knowledge, books and papers
 

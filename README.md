@@ -48,7 +48,6 @@ Grayscale Image Colorization with Generative Adversarial Networks. https://arxiv
 * [Automatic Image Colorization](https://github.com/kainoj/colnet) - Automatic Image Colorization with Simultaneous Classification – based on "Let there be Color!".
 * [Image colorization with GANs](https://github.com/karoly-hars/GAN_image_colorizing) - Image colorization with generative adversarial networks on the CIFAR10 dataset.
 * [Colorful Image Colorization PyTorch](https://github.com/Time0o/pytorch-colorful-colorization) - A from-scratch PyTorch implementation of "Colorful Image Colorization" by Zhang et al. created for the Deep Learning in Data Science course at KTH Stockholm.
-* [Colorful Image Colorization](https://github.com/Epiphqny/Colorization) - Pytorch implementation of the paper Colorful Image Colorization https://arxiv.org/abs/1603.08511
 * [Square-Images-Colorization](https://github.com/done1892/Square-Images-Colorization) - Colorization algorithms for images depicting cities squares
 * [DDColor](https://github.com/piddnad/DDColor) - Automatic colorization with dual decoders, for photo-realistic results on black-and-white photos (ICCV 2023). Pretrained models available. https://arxiv.org/abs/2212.11613
 * [BigColor](https://github.com/KIMGEONUNG/BigColor) - Automatic colorization of natural images using a generative color prior (ECCV 2022). https://arxiv.org/abs/2207.09685

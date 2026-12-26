@@ -2,7 +2,7 @@
 
 A curated list of awesome AI-powered image coloring frameworks, libraries and software. Inspired by `josephmisiti/awesome-machine-learning`. It's a good idea to explore the GitHub topic as well - [Topic "Image colorization"](https://github.com/topics/image-colorization). In comparison to the awesome list `MarkMoHR/Awesome-Image-Colorization` (which focuses on research papers), I focus on practical open-source software.
 
-**Important:** this list covers tools and algorithms that colorize or restore existing images, such as old black-and-white photos. Coloring-book and color-by-number apps, and general-purpose AI image generators, are out of scope.
+**Important:** this list covers tools and algorithms that colorize or restore existing images and video, such as old black-and-white photos. Coloring-book and color-by-number apps, and general-purpose AI image generators, are out of scope.
 
 ## Considerations
 

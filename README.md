@@ -29,7 +29,7 @@ Grayscale Image Colorization with Generative Adversarial Networks. https://arxiv
 #### Keras
 
 * [Coloring Black and White photos with Neural Networks](https://github.com/emilwallner/Coloring-greyscale-images) - Coloring black and white images with deep learning.
-* [JadeBlue96](https://github.com/JadeBlue96/Image-Colorization-of-Historical-Paintings) - Recolorizing grayscaled historical paintings and photos with Deep Learning using an Autoencoder CNN.
+* [Image Colorization of Historical Paintings](https://github.com/kgeorgiev42/Image-Colorization-of-Historical-Paintings) - Recolorizing grayscaled historical paintings and photos with Deep Learning using an Autoencoder CNN.
 * [Image-Coloring](https://github.com/aman-chauhan/Image-Coloring) - Deep Neural Net for coloring grayscale images using local and global image features
 * [Image-Colorization](https://github.com/thevarunsharma/Image-Colorization) - Automatic Image Colorization using a Convolutional Network (U-Net)
 
@@ -40,14 +40,14 @@ Grayscale Image Colorization with Generative Adversarial Networks. https://arxiv
 #### Caffee
 
 * [Colorful Image Colorization](https://github.com/richzhang/colorization) - Automatic colorization using deep neural networks. "Colorful Image Colorization." In ECCV, 2016. http://richzhang.github.io/colorization/
-* [Interactive Deep Colorization](https://github.com/junyanz/interactive-deep-colorization) - Deep learning software for colorizing black and white images with a few clicks. https://richzhang.github.io/ideepcolor/
+* [Interactive Deep Colorization](https://github.com/junyanz/interactive-deep-colorization) - Deep learning software for colorizing black and white images with a few clicks. https://richzhang.github.io/InteractiveColorization/
 
 #### PyTorch
 
-* [Interactive Deep Colorization in PyTorch](https://github.com/richzhang/colorization-pytorch) - PyTorch reimplementation of Interactive Deep Colorization https://richzhang.github.io/ideepcolor/
+* [Interactive Deep Colorization in PyTorch](https://github.com/richzhang/colorization-pytorch) - PyTorch reimplementation of Interactive Deep Colorization https://richzhang.github.io/InteractiveColorization/
 * [Automatic Image Colorization](https://github.com/kainoj/colnet) - Automatic Image Colorization with Simultaneous Classification – based on "Let there be Color!".
 * [Image colorization with GANs](https://github.com/karoly-hars/GAN_image_colorizing) - Image colorization with generative adversarial networks on the CIFAR10 dataset.
-* [Colorful Image Colorization PyTorch](https://github.com/Time0o/pytorch-colorful-colorization) - A from-scratch PyTorch implementation of "Colorful Image Colorization" by Zhang et al. created for the Deep Learning in Data Science course at KTH Stockholm.
+* [Colorful Image Colorization PyTorch](https://github.com/Time0o/colorful-colorization) - A from-scratch PyTorch implementation of "Colorful Image Colorization" by Zhang et al. created for the Deep Learning in Data Science course at KTH Stockholm.
 * [Square-Images-Colorization](https://github.com/done1892/Square-Images-Colorization) - Colorization algorithms for images depicting cities squares
 * [DDColor](https://github.com/piddnad/DDColor) - Automatic colorization with dual decoders, for photo-realistic results on black-and-white photos (ICCV 2023). Pretrained models available. https://arxiv.org/abs/2212.11613
 * [BigColor](https://github.com/KIMGEONUNG/BigColor) - Automatic colorization of natural images using a generative color prior (ECCV 2022). https://arxiv.org/abs/2207.09685
@@ -89,7 +89,7 @@ Grayscale Image Colorization with Generative Adversarial Networks. https://arxiv
 
 ### iOS
 
-* [Colorizer iOS](https://github.com/alex011235/Colorizer-iOS) - Transform grayscale photos to color photos in iOS
+* [Colorizer iOS](https://github.com/Alex13832/Colorizer-iOS) - Transform grayscale photos to color photos in iOS
 
 ### Web
 
